@@ -1,0 +1,6 @@
+{
+  "name": "Infer Studio",
+  "description": "A collaborative maker studio, portfolio, and platform for showcasing open-source and tech creations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
